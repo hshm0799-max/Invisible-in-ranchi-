@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hshm0799-max.github.io/Invisible-in-ranchi-/sitemap.xml
